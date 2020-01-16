@@ -7,3 +7,9 @@ If you are running on Linux you may need to change your permissions to access th
 
 ## Using REPL
 To use the REPL (interactive shell) follow the instructions [here](https://docs.micropython.org/en/latest/esp8266/tutorial/repl.html)
+
+For Mac, identify the serial port being used and run the following to open an interactive shell:
+
+```
+screen /dev/tty.usbserial-XXXX 115200 –L
+```
