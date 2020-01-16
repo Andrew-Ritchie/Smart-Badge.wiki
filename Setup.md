@@ -16,6 +16,18 @@ screen /dev/tty.usbserial-XXXX 115200 –L
 
 ```
 
+For Mojave OS install the following.
+
+```
+https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+```
+
+Once installed use the following command.
+
+```
+screen /dev/tty.SLAB_USBtoUART 115200 –L
+```
+
 ## Installing `ampy`
 This tool allows easily accessing the ESP32 filesystem.
 
