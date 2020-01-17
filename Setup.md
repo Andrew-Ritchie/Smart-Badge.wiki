@@ -22,6 +22,12 @@ Note the version of MicroPython being used is esp32-idf3-20191220-v1.12.bin whic
 ## Using REPL
 To use the REPL (interactive shell) follow the instructions [here](https://docs.micropython.org/en/latest/esp8266/tutorial/repl.html)
 
+### Linux
+For Linux run the following:
+```
+picocom /dev/ttyUSB0 -b115200 
+```
+
 ### Mac
 For Mac, identify the serial port being used and run the following to open an interactive shell:
 
