@@ -34,3 +34,5 @@ This tool allows easily accessing the ESP32 filesystem.
 ```
 pip install adafruit-ampy
 ```
+
+Requires fix: https://github.com/scientifichackers/ampy/issues/19
