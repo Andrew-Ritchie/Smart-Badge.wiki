@@ -14,3 +14,6 @@ Connections:
 | SDA      |   MOSI (D13)     |
 | SCK      |   SCK (14)       |
 | LED      |   3.3V           |
+
+### Accelerometer
+https://learn.adafruit.com/circuitpython-hardware-lis3dh-accelerometer/software
