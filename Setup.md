@@ -5,6 +5,20 @@ Follow the installation instructions [here](https://docs.micropython.org/en/late
 
 If you are running on Linux you may need to change your permissions to access the USB ports.
 
+To erase the flash, identify the serial port being used and use the command:
+
+```
+esptool.py --port /dev/tty.usbserial-XXXXX erase_flash
+```
+
+And to flash MicroPython:
+
+```
+esptool.py --chip esp32 --port /dev/tty.usbserial-0001 write_flash -z 0x1000 esp32-idf3-20191220-v1.12.bin
+```
+
+Note the version of MicroPython being used is esp32-idf3-20191220-v1.12.bin which can be found [here](https://micropython.org/download#esp32)
+
 ## Using REPL
 To use the REPL (interactive shell) follow the instructions [here](https://docs.micropython.org/en/latest/esp8266/tutorial/repl.html)
 
