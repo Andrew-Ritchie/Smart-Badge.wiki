@@ -16,5 +16,5 @@ Connections:
 | LED      |   3.3V           |
 
 ### Accelerometer
-https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/python-circuitpython  __
+https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/python-circuitpython
 _Uses circuit python but similar enough_
