@@ -8,14 +8,14 @@ Connections:
 
 | Display  |  ESP32           |
 |----------|------------------|
-| Vcc      |   Pin 14         |
+| Vcc      |   3V3        |
 | GND      |   GND            |
-| CS       |   Pin 13         |
-| RESET    |   Pin 4          |
-| AO       |   Pin 12         |
-| SDA      |   MOSI (Pin 18)  |
-| SCK      |   SCK (Pin 19)   |
-| LED      |   Pin 2          |
+| CS       |   Pin 18         |
+| RESET    |   Pin 5          |
+| AO       |   Pin 19         |
+| SDA      |   MOSI (Pin 13)  |
+| SCK      |   SCK (Pin 14)   |
+| LED      |   Pin 23          |
 
 ### Accelerometer
 https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/python-circuitpython
