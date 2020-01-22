@@ -1,6 +1,7 @@
 These instructions are for building an flashing the firmware needed for the SmartBadge to the ESP32.
 
 ## Installing Dependencies
+
 ```sh
 sudo apt-get install build-essential libreadline-dev libffi-dev git pkg-config libsdl2-2.0-0 libsdl2-dev python
 git clone --recurse-submodules https://github.com/littlevgl/lv_micropython.git
@@ -9,6 +10,7 @@ cd esp-idf
 git checkout <Current supported ESP-IDF commit hash>
 git submodule update --init --recursive
 ```
+To find the correct hash run the `make -C ports/esp32 LV_CFLAGS="-DLV_COLOR_DEPTH=16 -DLV_COLOR_16_SWAP=1" BOARD=GENERIC_SPIRAM deploy` command and possible hashes will be displayed.
 
 Install the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html)
 
