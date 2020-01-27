@@ -1,4 +1,4 @@
-If the board has already been flashed with the firmware and you only wish to access the filesystem or REPL skip to [using REPL](https://github.com/Andrew-Ritchie/Smart-Badge/wiki/Setup/_edit#using-repl), or [accessing the filesystem](https://github.com/Andrew-Ritchie/Smart-Badge/wiki/Setup/_edit#installing-ampy).
+If the board has already been flashed with the firmware and you only wish to access the filesystem or REPL skip to [using REPL](#using-repl), or [accessing the filesystem](#installing-ampy).
 
 ## Install esptools
 This is needed to flash the device with the microPython firmware.
