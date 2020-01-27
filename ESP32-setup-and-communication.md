@@ -1,3 +1,5 @@
+If the board has already been flashed with the firmware and you only wish to access the filesystem or REPL skip to [using REPL](https://github.com/Andrew-Ritchie/Smart-Badge/wiki/Setup/_edit#using-repl), or [accessing the filesystem](https://github.com/Andrew-Ritchie/Smart-Badge/wiki/Setup/_edit#installing-ampy).
+
 ## Install esptools
 This is needed to flash the device with the microPython firmware.
 
@@ -49,7 +51,7 @@ screen /dev/tty.SLAB_USBtoUART 115200 –L
 ```
 
 ## Installing `ampy`
-This tool allows easily accessing the ESP32 filesystem.
+This tool allows easy access to the ESP32 filesystem.
 
 ```
 pip install adafruit-ampy
