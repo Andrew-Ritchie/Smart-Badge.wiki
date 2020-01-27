@@ -1,6 +1,7 @@
 If the board has already been flashed with the firmware and you only wish to access the filesystem or REPL skip to [using REPL](#using-repl), or [accessing the filesystem](#installing-ampy).
 
 ## Install esptools
+**This section is outdated! See the other page on building the firmware**
 This is needed to flash the device with the microPython firmware.
 
 Follow the installation instructions [here](https://docs.micropython.org/en/latest/esp32/tutorial/intro.html#esp32-intro) to install `esptools`.
