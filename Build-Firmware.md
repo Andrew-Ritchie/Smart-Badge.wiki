@@ -1,4 +1,5 @@
 These instructions are for building an flashing the firmware needed for the SmartBadge to the ESP32.
+You may need to install the [communications tools](https://github.com/Andrew-Ritchie/Smart-Badge/wiki/communication-with-ESP32)before proceeding
 
 ## Installing Dependencies
 
@@ -12,7 +13,7 @@ git submodule update --init --recursive
 ```
 To find the correct hash run the `make -C ports/esp32 LV_CFLAGS="-DLV_COLOR_DEPTH=16 -DLV_COLOR_16_SWAP=1" BOARD=GENERIC_SPIRAM deploy` command and possible hashes will be displayed.
 
-**Note: The V4.x must be selected for Bluetooth to work properly.**
+**Note: The V4.x esp-idf must be selected for Bluetooth to work properly.**
 
 Install the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html)
 
