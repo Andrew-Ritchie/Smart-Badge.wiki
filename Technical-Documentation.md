@@ -3,7 +3,7 @@ This page documents the software on the SmartBadge.
 ## Structure
 File structure
 
-## Classes
+## Modules
 <!-- --------------------------------------------- Bluetooth -->
 <details>
 <summary><b>Bluetooth</b></summary>
