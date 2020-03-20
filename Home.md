@@ -10,7 +10,7 @@ Here are some links you may find useful:
 | Topic                         | Description                                                      |
 | ----------------------------- | ---------------------------------------------------------------- |
 | [Quick start](Quick-Start)    | Instructions on how to make your first changes to the SmartBadge |
-| [Examples - TODO]()           | Some example scripts to get you going                            |
+| [Examples - TODO](Examples)   | Some example scripts to get you going                            |
 | [Technical documentation](Technical-Documentation) | Documentation for the system's software     |
 | [Help - TODO]()               | Some guidance on how to overcome common issues                   |
 
