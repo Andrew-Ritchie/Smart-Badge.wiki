@@ -42,6 +42,48 @@ File structure
  > Sends `data` to the connected master.
 </details>
 
+<!-- --------------------------------------------- Sensors -->
+<details>
+<summary><b>Sensors and Buttons</b></summary>
+
+ ### `lib.ext.sensors`
+
+ This module contains classes for sensors and the input buttons.
+
+ #### `Accelerometer`
+> ##### `Accelerometer()`
+> Initialises an lis3dh style accelerometer for use via an I<sup>2</sup>C connection.
+
+> ##### `Accelerometer.get_values()`
+> Returns a tuple with the x, y, and z channels for acceleration
+
+> ##### `Accelerometer.get_value_x()`
+> Returns the acceleration in the x direction.
+
+> ##### `Accelerometer.get_value_y()`
+> Returns the acceleration in the y direction.
+
+> ##### `Accelerometer.get_value_z()`
+> Returns the acceleration in the z direction.
+
+ #### `Button`
+> ##### `Button(pin, active=1)`
+> Initialises a button object with the GPIO `pin`. The pin can be set to be active-high (1) or active-low (0) using the `active` argument. By default this is set to active-high.
+
+> ##### `Button.get_value()`
+> Returns the current value of the button.
+
+> ##### `Button.set_callback_edge(fn)`
+> Sets a callback function, `fn` to be called once when the button is pressed. Holding the button down does **not** repeatedly trigger the callback.
+
+ #### `Buttons`
+ A container class for the buttons on the SmartBadge. Each button may be accessed via the fields of this class.
+ > ##### `Buttons(up, down, left, right, a, b, x, y)`
+ > Initialises the eight buttons present on the SmartBadge. The parameters are the GPIO pin numbers to be used for the buttons.
+
+</details>
+
+
 <!-- --------------------------------------------- Example -->
 <details>
 <summary><b>Example</b></summary>
